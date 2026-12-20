@@ -14,9 +14,10 @@ Projeto prático desenvolvido para o desafio da DIO em ambiente isolado (`host-o
 ## 3. Cenários de Teste
 
 ### 3.1. Força Bruta em FTP
-* **Comando executado:** `PREENCHER`
-* **Validação de acesso:** `PREENCHER`
-* **Evidências:** `adicionar prints de images/`
+* **Comando executado:** `medusa -h 192.168.56.102 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp`
+* **Validação de acesso:** `ftp 192.168.56.102` com credencial `msfadmin:msfadmin` (`230 Login successful.`)
+* **Evidências:**
+![Ataque Medusa FTP e validação](images/01-ftp-medusa-validacao.png)
 
 ### 3.2. Formulário Web (DVWA)
 * **Configuração do DVWA:** `PREENCHER`
