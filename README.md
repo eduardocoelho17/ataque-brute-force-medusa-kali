@@ -3,8 +3,8 @@
 Projeto prático desenvolvido para o desafio da DIO em ambiente isolado (`host-only`).
 
 ## 1. Ambiente do Laboratório
-* **Atacante:** Kali Linux — IP: `PREENCHER`
-* **Alvo:** Metasploitable 2 — IP: `PREENCHER`
+* **Atacante:** Kali Linux — IP: `192.168.56.103`
+* **Alvo:** Metasploitable 2 — IP: `192.168.56.102`
 * **Rede:** VirtualBox *Host-Only*
 
 ## 2. Wordlists Utilizadas
