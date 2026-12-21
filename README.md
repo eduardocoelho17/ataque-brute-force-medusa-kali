@@ -35,6 +35,7 @@ Projeto prático desenvolvido para o desafio da DIO em ambiente isolado (`host-o
 * **Evidências:**
 
 ![Enumeração de usuários SMB no Metasploitable 2](images/03-smb-enumeracao.png)
+![Password spraying SMB no Metasploitable 2](images/04-smb-password-spraying.png)
 
 ## 4. Recomendações de Mitigação
 * `PREENCHER`
