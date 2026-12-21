@@ -30,9 +30,11 @@ Projeto prático desenvolvido para o desafio da DIO em ambiente isolado (`host-o
 
 ### 3.3. Enumeração e Password Spraying em SMB
 * **Enumeração de usuários:** Sessão nula via SMB (enum4linux / enumeração RID) contra 192.168.56.102 retornou usuários do domínio METASPLOITABLE, incluindo Administrator, nobody, root, daemon, bin e sys.
-* **Comando de password spraying:** `PREENCHER`
-* **Validação de acesso:** `PREENCHER`
-* **Evidências:** `adicionar prints de images/`
+* **Comando de password spraying:** `medusa -h 192.168.56.102 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50`
+* **Validação de acesso:** Credencial válida msfadmin:msfadmin via SMB (smbnt) com [SUCCESS (ADMIN$ - Access Allowed)]
+* **Evidências:**
+
+![Enumeração de usuários SMB no Metasploitable 2](images/03-smb-enumeracao.png)
 
 ## 4. Recomendações de Mitigação
 * `PREENCHER`
