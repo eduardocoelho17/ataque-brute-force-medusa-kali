@@ -29,7 +29,7 @@ Projeto prático desenvolvido para o desafio da DIO em ambiente isolado (`host-o
 ![Ataque Medusa em formulário web DVWA](images/02-dvwa-medusa.png)
 
 ### 3.3. Enumeração e Password Spraying em SMB
-* **Enumeração de usuários:** `PREENCHER`
+* **Enumeração de usuários:** Sessão nula via SMB (enum4linux / enumeração RID) contra 192.168.56.102 retornou usuários do domínio METASPLOITABLE, incluindo Administrator, nobody, root, daemon, bin e sys.
 * **Comando de password spraying:** `PREENCHER`
 * **Validação de acesso:** `PREENCHER`
 * **Evidências:** `adicionar prints de images/`
